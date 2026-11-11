@@ -1,0 +1,96 @@
+skill:
+  version: 2
+  preset: events
+  writer: site_pages
+  summary: 活动主体是 channel，包含时间地点及文章、嘉宾、资源。
+  home:
+    template: index
+    hero_fields: []
+    slots: 0
+  navigation: {}
+  site_fields:
+  - logo_url
+  - event_type
+  - event_status_options
+  page_types:
+  - template: channel
+    role: channel
+    writable:
+    - description
+    - tags
+    - content
+    - key_points
+    - thumb_image_url
+    - hero_image_url
+    - video_url
+    - asset_url
+    - start_datetime
+    - end_datetime
+    - event_type
+    - address
+    - registration_url
+    - featured
+  - template: feedback_error
+    role: feedback_error
+    writable: []
+  - template: feedback_error_turbo_stream
+    role: feedback_error_turbo_stream
+    writable: []
+  - template: feedback_success
+    role: feedback_success
+    writable: []
+  - template: feedback_success_turbo_stream
+    role: feedback_success_turbo_stream
+    writable: []
+  - template: index
+    role: index
+    writable: []
+  - template: page.article
+    role: page.article
+    writable:
+    - subtitle
+    - thumb_image
+    - description
+    - content
+  - template: page.asset
+    role: page.asset
+    writable:
+    - asset_url
+    - description
+    - content
+  - template: page.person
+    role: page.person
+    writable:
+    - organization
+    - contact
+    - avatar_url
+    - description
+    - content
+  - template: search
+    role: search
+    writable: []
+  - template: tag
+    role: tag
+    writable: []
+  limits:
+    channels: 20
+    pages: 100
+  industries: []
+  content_model:
+    hierarchy:
+    - channel
+    - page.article
+    body_field: content
+    default_access: public
+    source_of_truth: site_pages
+    boundaries:
+    - 报名使用真实外部地址，不提供支付和签到系统
+  customization:
+    mode: organization_candidate
+    protected:
+    - content_model
+    - source_references
+    - permissions
+    - identity
+    - forms
+    - dam_references

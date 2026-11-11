@@ -1,0 +1,58 @@
+{
+  "context_schema": {
+    "label": "活动内容",
+    "types": {
+      "article": {
+        "label": "活动文章",
+        "fields": {
+          "topics": {
+            "label": "文章主题"
+          },
+          "summary": {
+            "label": "文章摘要"
+          },
+          "key_points": {
+            "label": "主要内容"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "相关文章"
+          }
+        }
+      },
+      "speaker": {
+        "label": "嘉宾",
+        "fields": {
+          "topics": {
+            "label": "专业方向"
+          },
+          "summary": {
+            "label": "嘉宾简介"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "相关嘉宾"
+          }
+        }
+      },
+      "asset": {
+        "label": "活动资料",
+        "fields": {
+          "topics": {
+            "label": "资料主题"
+          },
+          "summary": {
+            "label": "资料说明"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "相关资料"
+          }
+        }
+      }
+    }
+  }
+}

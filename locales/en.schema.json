@@ -1,0 +1,58 @@
+{
+  "context_schema": {
+    "label": "Event content",
+    "types": {
+      "article": {
+        "label": "Event article",
+        "fields": {
+          "topics": {
+            "label": "Article topics"
+          },
+          "summary": {
+            "label": "Article summary"
+          },
+          "key_points": {
+            "label": "Main points"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "Related articles"
+          }
+        }
+      },
+      "speaker": {
+        "label": "Speaker",
+        "fields": {
+          "topics": {
+            "label": "Expertise"
+          },
+          "summary": {
+            "label": "Speaker bio"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "Related speakers"
+          }
+        }
+      },
+      "asset": {
+        "label": "Event asset",
+        "fields": {
+          "topics": {
+            "label": "Asset topics"
+          },
+          "summary": {
+            "label": "Asset description"
+          }
+        },
+        "relations": {
+          "related_to": {
+            "label": "Related assets"
+          }
+        }
+      }
+    }
+  }
+}

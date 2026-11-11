@@ -1,0 +1,16 @@
+apply: site_pages
+page_template: page
+ask_path: -/search
+arrangements:
+  - key: original
+    title: 活动按原路径排开
+    description: 日程、资料和嘉宾页保持来源里的上下级。
+    rule: original
+  - key: tracks
+    title: 顶层目录收成活动组
+    description: 每个顶层文件夹成为一组活动。
+    rule: top_folder
+  - key: flat
+    title: 活动页都挂在首页
+    description: 导入的活动不再分子目录。
+    rule: flat
