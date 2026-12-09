@@ -21,7 +21,7 @@
       {%- endif -%}
       <h1 class="mt-2 text-4xl font-semibold tracking-tight text-accent lg:text-5xl">{% render 'page_title', item: page %}</h1>
       <p class="mt-4 text-sm text-base-content/60">
-        {{ page.published_at | default: page.created_at | date: "%b %d, %Y" }}
+        {{ page.published_at | default: page.created_at | date: "%Y-%m-%d" }}
       </p>
     </div>
   </section>

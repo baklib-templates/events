@@ -21,7 +21,7 @@
       {%- endif -%}
     </div>
     <div class="min-w-0">
-      <div class="text-xs text-base-content/60">{{ published | date: '%b %d, %Y' }}</div>
+      <div class="text-xs text-base-content/60">{{ published | date: '%Y-%m-%d' }}</div>
       <h4 class="mt-1 line-clamp-2 text-sm font-semibold leading-snug text-base-content group-hover:text-primary">
         {% render 'page_title', item: post %}
       </h4>
@@ -45,7 +45,7 @@
     </div>
     <div class="flex flex-1 flex-col p-5">
       <div class="flex items-center gap-2 text-xs font-medium text-base-content/60">
-        <time datetime="{{ published | date: '%Y-%m-%d' }}">{{ published | date: '%b %d, %Y' }}</time>
+        <time datetime="{{ published | date: '%Y-%m-%d' }}">{{ published | date: '%Y-%m-%d' }}</time>
         {%- if post.parent -%}
           <span aria-hidden="true">·</span>
           <span>{% render 'page_title', item: post.parent %}</span>

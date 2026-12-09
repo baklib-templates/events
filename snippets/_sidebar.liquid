@@ -100,7 +100,7 @@
             data-turbo-action="advance"
           >
             <div class="line-clamp-2 text-sm font-semibold leading-snug text-base-content group-hover:text-primary">{% render 'page_title', item: art %}</div>
-            <div class="mt-1 text-xs text-base-content/60">{{ art.published_at | default: art.created_at | date: '%b %d, %Y' }}</div>
+            <div class="mt-1 text-xs text-base-content/60">{{ art.published_at | default: art.created_at | date: '%Y-%m-%d' }}</div>
           </a>
         </li>
       {%- endfor -%}

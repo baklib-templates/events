@@ -121,7 +121,7 @@
           {%- assign recent_count = recent_count | plus: 1 -%}
           <div class="list-row">
             <a href="{{ ch.path | default: ch.url }}" class="font-semibold text-base-content transition-colors hover:text-primary" data-turbo-frame="main-content-frame" data-turbo-action="advance">{% render 'page_title', item: ch %}</a>
-            <span class="text-sm text-base-content/60">{{ start_raw | date: "%b %d, %Y" }}</span>
+            <span class="text-sm text-base-content/60">{{ start_raw | date: "%Y-%m-%d" }}</span>
           </div>
         {%- endif -%}
       {%- endfor -%}
@@ -153,7 +153,7 @@
           {%- assign past_count = past_count | plus: 1 -%}
           <div class="list-row">
             <a href="{{ ch.path | default: ch.url }}" class="font-semibold text-base-content transition-colors hover:text-primary" data-turbo-frame="main-content-frame" data-turbo-action="advance">{% render 'page_title', item: ch %}</a>
-            <span class="text-sm text-base-content/60">{{ end_raw | date: "%b %d, %Y" }}</span>
+            <span class="text-sm text-base-content/60">{{ end_raw | date: "%Y-%m-%d" }}</span>
           </div>
         {%- endif -%}
       {%- endfor -%}

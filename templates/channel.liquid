@@ -59,11 +59,11 @@
     <div class="surface-panel grid gap-6 p-6 md:grid-cols-2 xl:grid-cols-4">
       <div>
         <p class="text-xs uppercase tracking-wider text-base-content/50">{{ 'templates.channel.start' | t }}</p>
-        <p class="mt-1 font-medium text-base-content">{% if start_dt %}{{ start_dt | date: "%b %d, %Y" }}{% else %}{{ 'generic.tba' | t }}{% endif %}</p>
+        <p class="mt-1 font-medium text-base-content">{% if start_dt %}{{ start_dt | date: "%Y-%m-%d" }}{% else %}{{ 'generic.tba' | t }}{% endif %}</p>
       </div>
       <div>
         <p class="text-xs uppercase tracking-wider text-base-content/50">{{ 'templates.channel.end' | t }}</p>
-        <p class="mt-1 font-medium text-base-content">{% if end_dt %}{{ end_dt | date: "%b %d, %Y" }}{% else %}{{ 'generic.tba' | t }}{% endif %}</p>
+        <p class="mt-1 font-medium text-base-content">{% if end_dt %}{{ end_dt | date: "%Y-%m-%d" }}{% else %}{{ 'generic.tba' | t }}{% endif %}</p>
       </div>
       <div>
         <p class="text-xs uppercase tracking-wider text-base-content/50">{{ 'templates.channel.event_type' | t }}</p>

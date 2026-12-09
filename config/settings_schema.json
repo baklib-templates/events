@@ -4,7 +4,7 @@
     "theme_name": "events",
     "theme_label": "t:schema.theme_label",
     "theme_description": "t:schema.theme_description",
-    "theme_version": "1.0.0",
+    "theme_version": "1.0.1",
     "theme_syntax_version": "v2",
     "theme_scope": "cms",
     "theme_author": "Baklib",
@@ -117,14 +117,14 @@
         "type": "textarea",
         "label": "t:schema.site_settings.settings.event_type.label",
         "rows": 4,
-        "default": "webinar\nconference\ntraining\nmeetup"
+        "default": "年度峰会\n线上研讨会\n技术实训营\n城市沙龙"
       },
       {
         "id": "event_status_options",
         "type": "textarea",
         "label": "t:schema.site_settings.settings.event_status_options.label",
         "rows": 3,
-        "default": "upcoming\nrecent\npast"
+        "default": "即将开始\n进行中\n往期回顾"
       }
     ]
   },
