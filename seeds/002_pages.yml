@@ -22,7 +22,7 @@ pages:
         end_datetime: "2026-09-13"
         event_type: "conference"
         address: "San Francisco + Online"
-        registration_url: "https://example.com/events/scale-2026/register"
+        registration_url: "https://your-domain.invalid/events/scale-2026/register"
         featured: true
         event_status: "upcoming"
       children:
@@ -52,7 +52,7 @@ pages:
           template_name: page.asset
           tags: ["asset", "download"]
           settings:
-            asset_url: "https://example.com/assets/scale-2026-deck.pdf"
+            asset_url: "https://your-domain.invalid/assets/scale-2026-deck.pdf"
             description: "Slide deck covering the full conference framework."
             content: "<p>This deck includes keynote highlights, benchmark tables, and implementation checklists.</p>"
 
@@ -70,12 +70,12 @@ pages:
         thumb_image_url: "https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1200&q=70"
         hero_image_url: "https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=1600&q=70"
         video_url: ""
-        asset_url: "https://example.com/assets/ai-buyer-journey-map.png"
+        asset_url: "https://your-domain.invalid/assets/ai-buyer-journey-map.png"
         start_datetime: "2026-08-22"
         end_datetime: "2026-08-22"
         event_type: "webinar"
         address: "Online"
-        registration_url: "https://example.com/events/ai-buyer-journey/register"
+        registration_url: "https://your-domain.invalid/events/ai-buyer-journey/register"
         featured: false
         event_status: "recent"
       children:
@@ -105,7 +105,7 @@ pages:
           template_name: page.asset
           tags: ["asset", "research"]
           settings:
-            asset_url: "https://example.com/assets/ai-buyer-journey-map.png"
+            asset_url: "https://your-domain.invalid/assets/ai-buyer-journey-map.png"
             description: "A visual map of high-intent moments across the full buyer lifecycle."
             content: "<p>Use this map to align campaign planning, qualification, and sales handoff.</p>"
 
@@ -158,6 +158,6 @@ pages:
           template_name: page.asset
           tags: ["asset", "operations"]
           settings:
-            asset_url: "https://example.com/assets/ops-checklist-workbook.pdf"
+            asset_url: "https://your-domain.invalid/assets/ops-checklist-workbook.pdf"
             description: "A workbook template for recurring operations reviews."
             content: "<p>Includes planning prompts, KPI sheets, and a weekly review cadence.</p>"
